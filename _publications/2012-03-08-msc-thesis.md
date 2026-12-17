@@ -2,7 +2,7 @@
 title: "Automatic Thesaurus Construction for Tigrigna Text Retrieval"
 collection: publications
 category: theses
-permalink: /publication/2012-03-08-msc-thesis
+permalink: /publication/2011-msc-thesis
 excerpt: "MSc thesis on automatically building a thesaurus to improve information retrieval for Tigrigna (Tigrinya) text. Graded Excellent."
 date: 2011
 venue: "MSc Thesis, Addis Ababa University, Ethiopia"
