@@ -29,7 +29,7 @@ author:
   bio              : "NLP, Speech, AI, LLM, RAG, KG"
   location         : "Taiwan"
   employer         : "Academia Sinica(TIGP)"
-  uri              : "https://hagos-hiete.github.io"
+  uri              : "https://sites.google.com/view/hagos-hiete-haftu/home"
   email            : "hagos.hiete@gmail.com" 
 
   # Academic websites
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "Hagos-Hiete"
+  github           : "https://hagos-hiete.github.io"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
