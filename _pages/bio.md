@@ -4,7 +4,7 @@ title: "About"
 author_profile: true
 ---
 
-[About Me
+About Me
 Hagos Hiete Haftu
 PhD Student | Institute of Information Science | Academia Sinica, Taiwan
 
@@ -42,4 +42,4 @@ MSc: Information Science.
 BSc: Computer Science.
 
 Professional Background
-Before beginning my doctoral studies, I worked as a university lecturer  in Mizan-Tepi University and Mekelle University and junior programmer in the Ethiopian telecommunications(Telecom) sector. These experiences strengthened my interest in applying computing and language technologies to real-world problems.]
+Before beginning my doctoral studies, I worked as a university lecturer  in Mizan-Tepi University and Mekelle University and junior programmer in the Ethiopian telecommunications(Telecom) sector. These experiences strengthened my interest in applying computing and language technologies to real-world problems.
