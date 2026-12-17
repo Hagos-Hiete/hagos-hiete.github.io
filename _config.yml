@@ -90,6 +90,8 @@ publication_category:
     title: 'Conference Papers'
   preprints:
     title: 'Preprints & Under Review'
+  theses:
+    title: 'Theses'
   books:
     title: 'Books'
 # Site Settings
