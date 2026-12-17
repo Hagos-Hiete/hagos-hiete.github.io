@@ -13,10 +13,10 @@ title                    : "Hagos Hiete Haftu"
 title_separator          : "-"
 name                     : &name "Hagos Hiete Haftu"
 description              : &description "PhD student SNHCC,IIS,Sinica(TIGP),NTHU"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      :"https://hagos-hiete.github.io",
+url                      : "https://hagos-hiete.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               :"Hagos-Hiete/hagos-hiete.github.io"
+repository               : "Hagos-Hiete/hagos-hiete.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -29,7 +29,7 @@ author:
   bio              : "NLP, Speech, AI, LLM, RAG, KG"
   location         : "Taiwan"
   employer         : "Academia Sinica(TIGP)"
-  uri              : https://hagos-hiete.github.io
+  uri              : "https://hagos-hiete.github.io"
   email            : "hagos.hiete@gmail.com" 
 
   # Academic websites
@@ -51,13 +51,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "Hagos-Hiete"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
