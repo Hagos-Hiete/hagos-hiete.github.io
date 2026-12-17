@@ -10,4 +10,4 @@ author_profile: true
 
 **Profiles:**
 - [Google Scholar](https://scholar.google.com/citations?user=rvflhvUAAAAJ&hl=en)
-- [GitHub]([https://github.com/Hagos-Hiete](https://hagos-hiete.github.io/))
+- [GitHub](https://hagos-hiete.github.io/)
