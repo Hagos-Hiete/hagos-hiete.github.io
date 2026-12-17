@@ -1,7 +1,10 @@
+---
 permalink: /research/
 title: "Research"
 author_profile: true
-Research Interests
+---
+
+
 My research interests lie at the intersection of Natural Language Processing, Speech Processing, and Artificial Intelligence, with a particular focus on developing language technologies for under-resourced and multilingual environments.
 
 1. Natural Language Processing (NLP)
