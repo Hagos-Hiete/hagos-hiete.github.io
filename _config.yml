@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : ""
+title                    : "Hagos Hiete Haftu"
 title_separator          : "-"
 name                     : &name "Hagos Hiete Haftu"
 description              : &description "PhD student SNHCC,IIS,Sinica(TIGP),NTHU"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : url: https://hagos-hiete.github.io",
+url                      :"https://hagos-hiete.github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "repository: Hagos-Hiete/hagos-hiete.github.io"
+repository               :"Hagos-Hiete/hagos-hiete.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
