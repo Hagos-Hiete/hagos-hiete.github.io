@@ -23,7 +23,7 @@ repository               : "Hagos-Hiete/hagos-hiete.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "HH.jpg"
   name             : "Hagos Hiete Haftu"
   pronouns         : # example: "she/her"  
   bio              : "NLP, Speech, AI, LLM, RAG, KG"
