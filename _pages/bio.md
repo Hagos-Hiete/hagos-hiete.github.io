@@ -4,7 +4,7 @@ title: "About Me"
 author_profile: true
 ---
 
-**PhD Student | Institute of Information Science | Academia Sinica, Taiwan**
+**PhD Student | SNHCC | Institute of Information Science | Academia Sinica | TIGP | NTHU , Taiwan**
 
 I am a PhD student at the Institute of Information Science, Academia Sinica, Taiwan, under the Taiwan International Graduate Program (TIGP), in collaboration with National Tsing Hua University (NTHU).
 
